@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PlaySports End of Year Mini Football Tournament</title>
+<meta name="claude:search" content="Landing page for the PlaySports end of year mini football tournament at PlaySports Club Turf in Ilorin. Ten teams in two groups of five play on one day, with free entry for regular customers. Shows kickoff time, format, awards and how to register by phone or WhatsApp. Green turf look with pitch markings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --turf:#0e3b29; --turf2:#14513a; --line:#f4f3ec; --flood:#f2c230; --ink:#10261c;
+  --bg:#f4f3ec; --card:#ffffff; --muted:#4c5f55; --rule:#d9d8cc;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0a1f16;--card:#112e22;--ink:#eef1ea;--muted:#a9bbb0;--rule:#24473a;}
+}
+:root[data-theme="dark"]{--bg:#0a1f16;--card:#112e22;--ink:#eef1ea;--muted:#a9bbb0;--rule:#24473a;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--flood);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* hero */
+.hero{background:var(--turf);color:var(--line);position:relative;overflow:hidden;padding:56px 0 72px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--turf) 0 90px,var(--turf2) 90px 180px);opacity:.55}
+.pitch{position:absolute;inset:auto -10% -40% -10%;height:100%;pointer-events:none;opacity:.35}
+.hero .wrap{position:relative}
+.club{font-weight:600;font-size:.95rem;letter-spacing:.02em;margin:0 0 28px;display:flex;align-items:center;gap:10px}
+.club i{width:12px;height:12px;border-radius:50%;background:var(--flood);display:inline-block}
+.hero h1{font-weight:800;font-size:clamp(2.6rem,9vw,5.6rem);max-width:12ch;letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(1.1rem,2.6vw,1.35rem);max-width:34ch;margin:22px 0 32px;color:#dfe8e0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--flood)}
+.btn.main{background:var(--flood);color:#2a2200}
+.btn.alt{color:var(--line)}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(244,243,236,.25);margin-top:48px;border:1px solid rgba(244,243,236,.25);border-radius:14px;overflow:hidden}
+.facts div{background:rgba(14,59,41,.9);padding:16px 18px}
+.facts b{display:block;font:800 1.5rem "Bricolage Grotesque",sans-serif}
+.facts span{font-size:.9rem;color:#cfdcd2}
+@media(min-width:760px){.facts{grid-template-columns:repeat(4,1fr)}}
+
+/* sections */
+section{padding:64px 0}
+h2{font-weight:800;font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:12px}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 32px}
+.grid{display:grid;gap:16px}
+@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.groups{display:grid;gap:16px}
+@media(min-width:620px){.groups{grid-template-columns:1fr 1fr}}
+.group{border:2px solid var(--turf2);border-radius:12px;padding:20px;background:var(--card)}
+.group h3{font-size:1.4rem;margin-bottom:14px}
+.slots{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.slots li{border-bottom:1px dashed var(--rule);padding:8px 0;color:var(--muted)}
+.awards{background:var(--turf);color:var(--line)}
+.awards .sub{color:#cfdcd2}
+.awards .card{background:rgba(244,243,236,.08);border-color:rgba(244,243,236,.25)}
+.awards .card p{color:#d8e3da}
+.reg{text-align:center}
+.reg .sub{margin-inline:auto}
+.reg .ctas{justify-content:center}
+.reg .btn.alt{color:var(--ink);border-color:var(--turf2)}
+footer{padding:28px 0 36px;border-top:1px solid var(--rule);color:var(--muted);font-size:.95rem;text-align:center}
+@media(prefers-reduced-motion:no-preference){.btn{transition:transform .15s}}
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--turf);z-index:30}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--turf);color:var(--line);border-bottom:1px solid rgba(244,243,236,.2)}
+.nav .bar{max-width:1040px;margin:0 auto;padding:0 20px;min-height:60px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 1.15rem "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--flood)}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:2px solid var(--flood);border-radius:999px;background:transparent;color:var(--line);font:600 .95rem "Work Sans",sans-serif;cursor:pointer}
+.menu-btn .bars,.menu-btn .bars::before,.menu-btn .bars::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative}
+.menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0}
+.menu-btn .bars::before{top:-6px}.menu-btn .bars::after{top:6px}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}
+.menu-btn[aria-expanded="true"] .bars::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars::after{top:0;transform:rotate(-45deg)}
+.drop{display:none;background:var(--turf2);border-top:1px solid rgba(244,243,236,.2)}
+.drop.open{display:block}
+.drop ul{list-style:none;margin:0 auto;padding:8px 20px 16px;max-width:1040px;display:grid;gap:2px}
+.drop a{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 4px;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(244,243,236,.12)}
+.drop a:hover{color:var(--flood)}
+.tag{font-size:.75rem;font-weight:600;background:var(--flood);color:#2a2200;border-radius:999px;padding:2px 10px}
+@media(min-width:760px){.drop ul{grid-template-columns:repeat(3,1fr);column-gap:24px}}
+/* live + table */
+.live{background:var(--card);border:2px solid var(--turf2);border-radius:14px;padding:24px;text-align:center}
+.live .st{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:#c9372c;display:inline-block}
+.live.on .dot{animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.live.on .dot{animation:none}}
+.score{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:18px 0 4px;font-family:"Bricolage Grotesque",sans-serif}
+.score .t{font-weight:800;font-size:clamp(1.1rem,4vw,1.7rem)}
+.score .n{font-weight:800;font-size:clamp(2.2rem,9vw,3.8rem);letter-spacing:.04em}
+.live p{margin:6px 0 0;color:var(--muted)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:12px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:420px;font-size:.98rem}
+th,td{padding:10px 12px;text-align:center;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--muted);font-size:.88rem}
+td.pts{font-weight:700}
+tr:last-child td{border-bottom:0}
+.tbl h3{font-size:1.3rem;margin:0 0 10px}
+.res{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px}
+.res li{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px}
+.res b{white-space:nowrap}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body::before,.nav,.pitch,.ctas{display:none!important}
+  .hero{padding:28px 0}
+  .hero::before{display:none}
+  section{padding:28px 0;break-inside:avoid}
+  .card,.group,.live,.tbl-wrap,.res li{break-inside:avoid}
+  .tbl-wrap{overflow:visible}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="bar">
+    <a class="brand" href="#top"><i></i> PlaySports</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drop"><span class="bars"></span><span>Menu</span></button>
+  </div>
+  <div class="drop" id="drop">
+    <ul>
+      <li><a href="#live">Live match <span class="tag">Live</span></a></li>
+      <li><a href="#table">Table</a></li>
+      <li><a href="#details">Details</a></li>
+      <li><a href="#format">Format</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#register">Register</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="pitch" viewBox="0 0 800 500" fill="none" stroke="#f4f3ec" stroke-width="3" aria-hidden="true">
+    <rect x="20" y="20" width="760" height="460"/><line x1="400" y1="20" x2="400" y2="480"/>
+    <circle cx="400" cy="250" r="70"/><rect x="20" y="150" width="110" height="200"/><rect x="670" y="150" width="110" height="200"/>
+  </svg>
+  <div class="wrap">
+    <p class="club"><i></i> PlaySports Club</p>
+    <h1>End of year mini football tournament</h1>
+    <p class="lead">One day, ten teams, and a full day of football to close the year.</p>
+    <div class="ctas">
+      <a class="btn main" href="#register">Register your team</a>
+      <a class="btn alt" href="#format">See the format</a>
+    </div>
+    <div class="facts">
+      <div><b>8:00 AM</b><span>Kickoff</span></div>
+      <div><b>1 day</b><span>Mid-December</span></div>
+      <div><b>10 teams</b><span>2 groups of 5</span></div>
+      <div><b>Free</b><span>Entry for regulars</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="details">
+  <div class="wrap">
+    <h2>What you need to know</h2>
+    <p class="sub">A friendly competition for the people who keep PlaySports busy all year.</p>
+    <div class="grid g3">
+      <div class="card"><h3>Where</h3><p>PlaySports Club Turf. Balls, bibs and whistles are all provided on the day.</p></div>
+      <div class="card"><h3>Who can play</h3><p>Teams made up of regular PlaySports customers. Only 10 teams will be accepted.</p></div>
+      <div class="card"><h3>Cost</h3><p>Registration is free. Just let us know your team name and who is on it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="format" style="padding-top:0">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Ten teams are split into two groups of five. Full fixtures will be shared with registered teams before the day.</p>
+    <div class="groups">
+      <div class="group"><h3>Group A</h3><ul class="slots"><li>Team 1</li><li>Team 2</li><li>Team 3</li><li>Team 4</li><li>Team 5</li></ul></div>
+      <div class="group"><h3>Group B</h3><ul class="slots"><li>Team 6</li><li>Team 7</li><li>Team 8</li><li>Team 9</li><li>Team 10</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="live" style="padding-top:0">
+  <div class="wrap">
+    <h2>Live match</h2>
+    <p class="sub">Follow the score of the game on the pitch. Refresh the page for the latest.</p>
+    <div class="live" id="liveCard"></div>
+  </div>
+</section>
+
+<section id="table" style="padding-top:0">
+  <div class="wrap">
+    <h2>Group tables</h2>
+    <p class="sub">Three points for a win, one for a draw. Teams are ordered by points, then goal difference, then goals scored.</p>
+    <div class="grid g2 tbl" id="tables"></div>
+    <ul class="res" id="results"></ul>
+  </div>
+</section>
+
+<section class="awards" id="awards">
+  <div class="wrap">
+    <h2>What you can win</h2>
+    <p class="sub">The winners and the runners up both go home with medals and cash. Individual awards are also up for grabs.</p>
+    <div class="grid g3">
+      <div class="card"><h3>Best player</h3><p>For the player who stood out across the day.</p></div>
+      <div class="card"><h3>Best goalkeeper</h3><p>For the safest pair of hands in the tournament.</p></div>
+      <div class="card"><h3>Highest goal scorer</h3><p>For whoever finds the net most often.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reg" id="register">
+  <div class="wrap">
+    <h2>Get your team in</h2>
+    <p class="sub">Spots are limited to 10 teams, so reach out early. Call or message us with your team name and your players.</p>
+    <div class="ctas">
+      <a class="btn main" href="tel:+2349129613899">Call 0912 961 3899</a>
+      <a class="btn alt" href="https://wa.me/2349129613899?text=Hello%2C%20I%20want%20to%20register%20my%20team%20for%20the%20PlaySports%20tournament.">Message on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">PlaySports Club Turf. End of year mini football tournament.</div>
+</footer>
+
+<script>
+/* Update this block as the games are played. */
+var DATA = {
+  teams: {
+    A: ["Team 1","Team 2","Team 3","Team 4","Team 5"],
+    B: ["Team 6","Team 7","Team 8","Team 9","Team 10"]
+  },
+  results: [],
+  live: null
+};
+
+function el(tag, cls, text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+
+function renderLive(){
+  var c=document.getElementById('liveCard'),L=DATA.live;c.textContent='';
+  var st=el('div','st');st.appendChild(el('span','dot'));
+  if(!L){
+    c.className='live';st.appendChild(el('span','','No match is live right now'));c.appendChild(st);
+    c.appendChild(el('p','','Kickoff is at 8:00 AM at PlaySports Club Turf.'));return;
+  }
+  c.className='live on';st.appendChild(el('span','','Live, Group '+L.group+(L.minute?(' at '+L.minute+"'"):'')));c.appendChild(st);
+  var s=el('div','score');s.appendChild(el('div','t',L.home));s.appendChild(el('div','n',L.hs+' : '+L.as));s.appendChild(el('div','t',L.away));c.appendChild(s);
+}
+
+function standings(g){
+  var rows={};DATA.teams[g].forEach(function(n){rows[n]={n:n,p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0}});
+  DATA.results.forEach(function(r){
+    if(r.g!==g||!rows[r.h]||!rows[r.a])return;
+    var h=rows[r.h],a=rows[r.a];h.p++;a.p++;h.gf+=r.hs;h.ga+=r.as;a.gf+=r.as;a.ga+=r.hs;
+    if(r.hs>r.as){h.w++;a.l++;h.pts+=3}else if(r.hs<r.as){a.w++;h.l++;a.pts+=3}else{h.d++;a.d++;h.pts++;a.pts++}
+  });
+  return Object.keys(rows).map(function(k){return rows[k]}).sort(function(x,y){
+    return y.pts-x.pts||(y.gf-y.ga)-(x.gf-x.ga)||y.gf-x.gf||x.n.localeCompare(y.n)});
+}
+
+function renderTables(){
+  var box=document.getElementById('tables');box.textContent='';
+  Object.keys(DATA.teams).forEach(function(g){
+    var wrap=el('div');wrap.appendChild(el('h3','','Group '+g));
+    var tw=el('div','tbl-wrap'),t=el('table'),hd=el('tr');
+    ['Team','P','W','D','L','GD','Pts'].forEach(function(h){hd.appendChild(el('th','',h))});
+    var th=el('thead');th.appendChild(hd);t.appendChild(th);
+    var tb=el('tbody');
+    standings(g).forEach(function(r){
+      var tr=el('tr'),gd=r.gf-r.ga;
+      [r.n,r.p,r.w,r.d,r.l,(gd>0?'+':'')+gd,r.pts].forEach(function(v,i){tr.appendChild(el('td',i===6?'pts':'',String(v)))});
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb);tw.appendChild(t);wrap.appendChild(tw);box.appendChild(wrap);
+  });
+  var rl=document.getElementById('results');rl.textContent='';
+  DATA.results.slice().reverse().forEach(function(r){
+    var li=el('li');li.appendChild(el('span','','Group '+r.g+': '+r.h+' vs '+r.a));li.appendChild(el('b','',r.hs+' : '+r.as));rl.appendChild(li);
+  });
+}
+
+(function menu(){
+  var b=document.getElementById('menuBtn'),d=document.getElementById('drop');
+  function set(o){d.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false')}
+  b.addEventListener('click',function(){set(!d.classList.contains('open'))});
+  d.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  document.addEventListener('click',function(e){if(!e.target.closest('.nav'))set(false)});
+})();
+
+renderLive();renderTables();
+</script>
+</body>
+</html>
